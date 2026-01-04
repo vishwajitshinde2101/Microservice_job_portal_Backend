@@ -1,0 +1,25 @@
+rootProject.name = 'job-portal-microservices'
+
+// Infrastructure services
+include 'infrastructure:eureka-server'
+include 'infrastructure:config-server'
+include 'infrastructure:api-gateway'
+
+// Core services
+include 'services:auth-service'
+include 'services:user-service'
+
+// Domain services
+include 'services:profile-service'
+include 'services:resume-service'
+include 'services:company-service'
+include 'services:job-service'
+include 'services:application-service'
+include 'services:search-service'
+include 'services:saved-items-service'
+include 'services:notification-service'
+include 'services:analytics-service'
+include 'services:admin-service'
+
+// Shared library
+include 'shared:common-lib'
